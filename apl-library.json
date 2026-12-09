@@ -1,20 +1,20 @@
 {
-  "name": "genutility",
-  "package": "genutility",
-  "version": "1.0.0",
-  "title": "مكتبة genutility — مكتبة genutility للغة APL للغة APL",
-  "description": "مكتبة genutility للغة APL. كلمات عربية للغة APL تلف حزمة genutility.",
-  "entry": "genutility_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "genutility"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "genutility"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-genutility"
+ "name": "genutility",
+ "package": "genutility",
+ "version": "1.0.0",
+ "title": "مكتبة genutility للغة APL",
+ "description": "مكتبة genutility للغة APL. كلمات عربية للغة APL تلف حزمة genutility.",
+ "entry": "genutility_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "genutility"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "genutility"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-genutility"
 }

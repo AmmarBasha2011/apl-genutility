@@ -3,7 +3,7 @@
  "package": "genutility",
  "version": "1.0.0",
  "title": "مكتبة genutility للغة APL",
- "description": "مكتبة genutility للغة APL. كلمات عربية للغة APL تلف حزمة genutility.",
+ "description": "مجموعة أدوات مساعدة متنوّعة بأسماء عربية: المتوسطات الهندسية ومدى العيّنات.",
  "entry": "genutility_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
